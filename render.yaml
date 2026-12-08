@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: codingwood-freelance-roadmap
+    buildCommand: "true"
+    staticPublishPath: ./public
